@@ -3,7 +3,7 @@ title: "Instrumento calibrado: isso basta para confiar nas medições?"
 author: "Ruan Mayworm"
 date: 2026-12-27
 date-modified: 2026-12-27
-description: "Entenda por que um instrumento com certificado de calibração válido ainda pode gerar dados inadequados na produção e como calibração e MSA se complementam."
+description: "Entenda por que um instrumento com calibração em dia ainda pode gerar dados inadequados na produção e como calibração e MSA se complementam."
 categories:
   - Metrologia
   - MSA
@@ -21,103 +21,112 @@ execute:
 
 Na rotina industrial, uma cena se repete com frequência. Um micrômetro digital volta da calibração com certificado recente e etiqueta verde no estojo. Ainda assim, o turno da manhã aprova peças que o turno da tarde reprova, e lotes liberados na usinagem acabam barrados na montagem final.
 
-Diante do impasse, a primeira reação costuma ser conferir a data de validade do certificado. Se o prazo está em dia, a culpa migra para a máquina ou para a ferramenta. Essa associação automática entre calibração válida e medição confiável falha justamente onde a decisão mais importa.
+Diante do impasse, a primeira reação costuma ser conferir se o instrumento está dentro do intervalo de calibração estabelecido. Se a próxima calibração ainda não está prevista para aquele momento, a suspeita pode recair sobre a máquina ou a ferramenta. Mas existe outra possibilidade: o próprio processo de medição.
 
-A resposta direta é clara. **Manter o instrumento calibrado é indispensável, mas não basta para garantir dados adequados à aplicação.** Isso não diminui a importância da calibração. Apenas mostra por que ela precisa atuar junto com a **Análise de Sistemas de Medição (MSA)** antes de sustentar aprovações de produto ou ajustes de processo.
+**A calibração é fundamental quando exigida pela aplicação, mas não basta para garantir medições confiáveis.** Na indústria, a **Análise de Sistemas de Medição (MSA)** complementa a calibração ao investigar como as medições se comportam nas condições reais de uso.
 
 ## O que a calibração realmente permite conhecer
 
-Segundo o **Vocabulário Internacional de Metrologia (VIM)**, calibrar é estabelecer, sob condições especificadas, uma relação entre os valores e as incertezas de padrões rastreáveis e as indicações correspondentes de um instrumento, também acompanhadas de incertezas. Essa relação permite, em seguida, obter um resultado de medição a partir de uma indicação.
+Segundo o **Vocabulário Internacional de Metrologia (VIM)**, calibrar envolve comparar, sob condições especificadas, as indicações de um instrumento com valores fornecidos por padrões de medição, considerando as incertezas associadas a ambos. Essa relação permite obter um resultado de medição a partir de uma indicação.
 
-Na prática, a calibração informa quanto o instrumento desvia de referências conhecidas, qual é a incerteza dessa verificação e em qual faixa ele foi avaliado. Sem esses dados, qualquer leitura perde vínculo com referências metrológicas confiáveis.
+Na prática, uma calibração pode informar quanto o instrumento desvia de uma referência, quais correções podem ser aplicadas e qual é a incerteza associada aos resultados da calibração. Ela é um elemento importante para estabelecer a rastreabilidade metrológica dos resultados obtidos posteriormente.
 
-Contudo, **ter um certificado na pasta é bem diferente de interpretar seus resultados**. Conferir apenas a data de validade não revela se o erro de indicação e a incerteza declarada cabem no critério de aceitação do processo, nem se a faixa calibrada cobre as cotas medidas na linha. Essa avaliação crítica é o primeiro passo da gestão metrológica, como detalhado no artigo sobre [análise crítica de certificados de calibração](../analise-critica-certificados-calibracao/index.qmd).
+Contudo, **ter um certificado na pasta é bem diferente de interpretar seus resultados**. É preciso verificar se os erros, as correções, a incerteza e os pontos ou a faixa calibrada são compatíveis com a aplicação. O certificado registra a calibração realizada; o intervalo para a próxima calibração deve ser definido e acompanhado conforme as necessidades de uso. Essa avaliação é detalhada no artigo sobre [análise crítica de certificados de calibração](../analise-critica-certificados-calibracao/index.qmd).
 
-Duas confusões recorrentes também merecem esclarecimento rápido.
+Três confusões recorrentes também merecem esclarecimento rápido.
 
 - **Calibração não é ajuste.** Calibrar descreve o comportamento do equipamento frente a um padrão, sem necessariamente modificá-lo. Ajustar é outra operação, que altera o instrumento para corrigir indicações. Um equipamento pode sair calibrado e ainda exigir correção ou manutenção.
+- **Calibração não é aprovação.** Um instrumento calibrado pode apresentar erros superiores aos limites aceitáveis para determinada aplicação. É necessário avaliar os resultados frente aos critérios estabelecidos.
 - **Rastreabilidade não assegura adequação automática.** O VIM ressalta que a rastreabilidade metrológica de um resultado não garante, por si só, que sua incerteza atenda a determinada finalidade, nem elimina erros humanos durante a medição.
 
 ::: {.callout-important title="Alerta metrológico"}
-Um certificado válido caracteriza o instrumento nas condições especificadas do ensaio. Ele não comprova, sozinho, que os dados obtidos no chão de fábrica sirvam para aprovar peças ou controlar um processo.
+O certificado documenta o desempenho do instrumento nas condições especificadas da calibração. Ele não comprova, sozinho, que os dados obtidos no chão de fábrica sirvam para aprovar peças ou controlar um processo.
 :::
 
 ## O que muda entre o laboratório e a linha de produção
 
-A calibração ocorre em um cenário muito controlado. No laboratório dimensional, a temperatura fica estabilizada perto de 20 °C, o instrumento mede padrões rígidos de geometria quase ideal e a operação cabe a um metrologista treinado.
+Em uma calibração dimensional de laboratório, as condições costumam ser controladas: a temperatura é monitorada, frequentemente próxima de 20 °C, utilizam-se padrões apropriados e segue-se um procedimento definido.
 
 Na produção, o cenário muda por inteiro. A peça real não possui a geometria de um bloco-padrão, o ambiente varia ao longo do turno e pessoas diferentes medem sob pressão de prazo. Cinco influências práticas costumam dominar essa passagem.
 
-- **Temperatura.** Peças recém-saídas de retificadoras ou tornos ainda retêm calor do corte e do fluido refrigerante. Segurar o arco do micrômetro por muito tempo também transfere calor das mãos e dilata o equipamento.
+- **Temperatura.** Peças recém-saídas de retificadoras ou tornos podem estar aquecidas pelo processo de usinagem. Segurar o arco do micrômetro por muito tempo também transfere calor das mãos e dilata o equipamento.
 - **Posicionamento e fixação.** Sem apoio padronizado, pequenas inclinações da peça em relação aos batentes mudam a leitura. Em peças esbeltas, a própria fixação pode causar deformação elástica.
 - **Força de contato.** Um operador aciona sempre a catraca de força constante, enquanto outro fecha o fuso diretamente pelo tambor. Mesmo com o equipamento calibrado, os resultados divergem.
 - **Condição da peça.** Ovalização, conicidade, rugosidade e marcas de usinagem alteram o valor conforme o ponto e o ângulo escolhidos para medir.
 - **Execução do procedimento.** Limpeza prévia, escolha dos pontos de contato e rotina de leitura variam entre turnos quando o método não está padronizado e treinado.
 
-### Quando menos de 1% da variação vem do instrumento
+### Um exemplo: medição de pinos de aço
 
-Para dimensionar esse contraste sem fórmulas pesadas, considere um cenário ilustrativo típico da usinagem de precisão. Uma célula de retificação produz pinos de aço temperado com diâmetro nominal de 25,000 mm e tolerância total de 50 µm (de 24,975 mm a 25,025 mm). A inspeção utiliza um micrômetro externo digital milesimal, recém-calibrado a 20 °C e plenamente aprovado em laboratório.
+Imagine uma fábrica que produz pinos com diâmetro nominal de 25,000 mm e limites de especificação de 24,975 mm a 25,025 mm. A tolerância total é de apenas 50 µm (0,050 mm). O micrômetro utilizado tem resolução de 0,001 mm e foi calibrado recentemente.
 
-No chão de fábrica, porém, os pinos chegam à bancada ainda aquecidos a 32 °C, apresentam ovalização média de 7 µm sem orientação definida de medição e passam pelas mãos de três operadores sem berço de apoio. Nessas condições reais, a incerteza operacional salta **quase nove vezes** frente ao desempenho obtido pelo instrumento isolado no laboratório.
+Na bancada, porém, os pinos chegam aquecidos, às vezes a 32 °C, são ligeiramente ovalizados e três operadores realizam as medições com diferentes formas de apoiar a peça e aplicar a força de contato.
 
-A @fig-fontes-variancia mostra a participação de cada fonte na variância total desse processo. Repare no contraste entre a barra inferior, ligada ao instrumento calibrado, e as quatro barras superiores associadas às condições reais da linha.
+Só a diferença de temperatura já pode ser relevante: um pino de aço de 25 mm a 32 °C pode apresentar um diâmetro cerca de 3,5 µm maior que a 20 °C (estimativa para expansão livre, adotando um coeficiente de expansão de 11,5 µm/(m·K) e desconsiderando os efeitos térmicos no micrômetro). Se todas as peças estiverem à mesma temperatura, esse efeito pode deslocar as leituras sem aumentar sua dispersão. Se a temperatura variar, também poderá contribuir para a variabilidade. A temperatura de referência usual para especificações dimensionais é 20 °C (ISO 1).
 
-![Decomposição percentual da variância no cenário ilustrativo dos pinos de 25,000 mm. Mais de 99% da variância total vêm das condições operacionais da medição, enquanto menos de 1% vem do instrumento calibrado isolado.](images/fig-01-fontes-variancia.png){#fig-fontes-variancia fig-alt="Gráfico de barras horizontais mostrando a participação percentual de cada fonte na variância do processo de medição no cenário ilustrativo dos pinos de aço de 25,000 mm. A temperatura da peça responde por 58,4%, a ovalização e forma da peça por 24,8%, operadores e interação com a peça por 10,9%, a repetibilidade na peça real por 4,9% e o instrumento calibrado por menos de 1% (0,99%)."}
+Outro detalhe: se a peça é ovalizada, medir em direções diferentes pode significar medir diâmetros realmente diferentes. Por isso, é necessário definir o **mensurando**, ou seja, aquilo que se pretende medir. Neste exemplo, imagine que o objetivo seja determinar um diâmetro local, em uma posição e direção especificadas, referido a 20 °C.
 
-A temperatura da peça responde sozinha por **58,4%** da variância observada. Em seguida aparecem a ovalização e a forma da peça (**24,8%**), as diferenças entre operadores e sua interação com as peças (**10,9%**) e a repetibilidade na peça real (**4,9%**). Já o instrumento calibrado (padrão, tendência e linearidade) contribui com **menos de 1%** (0,99%).
+A @fig-fontes-variancia apresenta um orçamento de incerteza simplificado e hipotético para essa situação. Ele mostra como as condições de uso podem pesar mais do que a contribuição associada à calibração.
 
-A calibração não estava errada. Ela apenas não tinha como enxergar o pino quente, a ovalização nem o aperto manual na bancada.
+![Exemplo hipotético de contribuições para a incerteza de medição. Os percentuais representam parcelas da incerteza-padrão combinada ao quadrado, e não resultados de um estudo real.](images/fig-01-fontes-variancia.svg){#fig-fontes-variancia fig-alt="Gráfico de barras com contribuições hipotéticas: posicionamento e forma, 44,4%; efeitos térmicos residuais, 25%; força de contato, 25%; repetibilidade residual, 2,8%; calibração, 2,8%. Incerteza-padrão combinada de 3,0 micrômetros."}
+
+Neste exemplo, a incerteza-padrão combinada é de 3,0 µm, seis vezes a contribuição da calibração, de 0,5 µm. **Os números são inventados para fins didáticos**, não medidos em uma fábrica. Os efeitos conhecidos são considerados corrigidos quando aplicável, e as parcelas restantes foram supostas independentes, sem dupla contagem. Os percentuais vêm dos quadrados das contribuições individuais mostradas no gráfico. Não se trata de um estudo de Gage R&R nem de uma comprovação de que o processo atende à tolerância.
+
+A ideia é simples: a calibração caracteriza o instrumento, mas não contempla automaticamente todos os efeitos que aparecem quando ele é utilizado na produção.
 
 ## Instrumento de medição não é sistema de medição
 
-O VIM distingue **instrumento de medição** (o dispositivo físico usado para medir) de **sistema de medição** (o conjunto de instrumentos e demais elementos necessários para produzir o resultado). Na prática da MSA, essa visão sistêmica é organizada pelo modelo **SWIPE**, sigla dos termos em inglês *Standard, Workpiece, Instrument, Person/Procedure e Environment*.
+O VIM distingue **instrumento de medição** (dispositivo utilizado para realizar medições) de **sistema de medição** (um ou mais instrumentos e, quando necessários, dispositivos auxiliares). Na MSA industrial, a análise se estende ao processo de medição como um todo. Uma forma de organizar suas influências é o modelo **SWIPE**, sigla dos termos em inglês *Standard, Workpiece, Instrument, Person/Procedure e Environment*.
 
-Em português, o modelo lembra que todo resultado nasce da interação entre seis pilares, somados à fixação e ao software quando aplicáveis. A @fig-modelo-swipe coloca o resultado da medição no centro e mostra que o instrumento é apenas uma das seis entradas do processo.
+Em português, o modelo lembra que o resultado pode ser influenciado por seis elementos principais, incluindo também a fixação e o software quando aplicáveis. A @fig-modelo-swipe coloca o resultado da medição no centro e mostra que o instrumento é apenas uma das seis entradas do processo.
 
 ![Modelo SWIPE das fontes de variação metrológica. O resultado da medição no centro decorre da interação entre Padrão, Peça, Instrumento, Operador, Procedimento e Ambiente.](images/fig-02-modelo-swipe.svg){#fig-modelo-swipe fig-alt="Diagrama conceitual do modelo SWIPE em português mostrando o círculo central Resultado da Medição recebendo setas convergentes de seis fatores: Padrão, Peça, Instrumento, Operador, Procedimento e Ambiente."}
 
-Essa perspectiva explica por que **trocar o instrumento por outro mais caro nem sempre resolve o problema**. Se a fábrica substituísse o micrômetro dos pinos por um equipamento sofisticado, mas seguisse medindo peças quentes a 32 °C e sem referência angular para a ovalização, quase toda a variação continuaria ali.
+Essa perspectiva explica por que **trocar o instrumento por outro mais caro nem sempre resolve o problema**. Se a fábrica substituísse o micrômetro, mas continuasse medindo peças quentes e sem controlar a posição e a força de contato, importantes fontes de incerteza permaneceriam.
 
-No exemplo ilustrativo dos pinos, o problema foi resolvido sem trocar o equipamento. Três medidas diretas sobre o processo de medição transformaram o resultado.
+No exemplo dos pinos, três ações poderiam melhorar as medições sem comprar outro instrumento:
 
-1. Aclimatação térmica em calha de resfriamento antes da bancada de inspeção.
-2. Uso de um berço em V com batente axial e medição padronizada em duas posições ortogonais a 90°.
-3. Treinamento no acionamento exclusivo da catraca de força constante.
+1. Aguardar a estabilização térmica das peças antes da inspeção, ou aplicar uma correção térmica adequada.
+2. Padronizar o apoio e a posição de medição conforme a característica dimensional especificada. Se necessário, medir em outras direções para investigar a forma da peça.
+3. Treinar os operadores para utilizar o dispositivo de força constante de acordo com o procedimento.
 
-Com o mesmo micrômetro calibrado, a incerteza operacional despencou e o processo tornou-se apto para a inspeção.
+Essas ações tendem a reduzir os efeitos identificados. Depois de implementá-las, é preciso avaliar novamente o desempenho do processo de medição para confirmar se ele atende às necessidades da inspeção.
 
 ## A adequação depende da decisão que você precisa tomar
 
 Mesmo com ambiente e método controlados, um equipamento calibrado pode ser inadequado por outro motivo. **A adequação metrológica não pertence ao instrumento isolado, mas à relação entre o sistema de medição e a finalidade da decisão.**
 
-Um mesmo paquímetro calibrado pode atender com tranquilidade a uma cota com tolerância de 1,0 mm e falhar diante de uma tolerância de 0,05 mm. Além disso, a exigência varia conforme o uso dos dados. Na **aprovação de produto**, compara-se a leitura com a tolerância da especificação. No **controle de processo**, é preciso perceber pequenas variações reais entre peças e desgaste de ferramenta antes que o processo saia de controle.
+Um mesmo paquímetro calibrado pode ser adequado para uma cota com tolerância de 1,0 mm e inadequado para uma com tolerância de 0,05 mm, dependendo do seu desempenho em uso. Além disso, a exigência varia conforme o uso dos dados. Na **aprovação de produto**, avalia-se o resultado frente aos limites de especificação, seguindo uma regra de decisão que considere a incerteza e os riscos envolvidos. No **controle de processo**, é preciso perceber pequenas variações reais entre peças e desgaste de ferramenta antes que o processo saia de controle.
 
 Para avaliar se o sistema atende a essa demanda, ajuda separar duas dimensões que discutimos no artigo sobre [exatidão e precisão](../exatidao-e-precisao/index.qmd). A **localização** mostra se a média das leituras coincide com a referência ou apresenta **tendência** deslocada. A **dispersão** descreve quanto leituras repetidas se espalham sob condições definidas. Pelo VIM, **exatidão** e **veracidade** são atributos qualitativos e não recebem um número direto. Na prática, quantificamos erro, tendência, desvio-padrão e incerteza.
 
-Há ainda uma terceira condição frequentemente ignorada, que é a **resolução e a discriminação**. Um instrumento calibrado pode ter incrementos grosseiros demais para distinguir diferenças relevantes entre peças, agrupando os dados em poucos degraus. O inverso também ilude. Exibir muitas casas decimais no visor não melhora a discriminação quando a variabilidade do sistema é maior que o último dígito mostrado.
+Há ainda uma terceira condição frequentemente ignorada, que é a **resolução e a discriminação**. Um instrumento calibrado pode ter incrementos grosseiros demais para distinguir diferenças relevantes entre peças, agrupando os dados em poucos degraus. O inverso também ilude. Exibir muitas casas decimais no visor não garante que pequenas diferenças entre peças possam ser distinguidas quando a variabilidade das medições é elevada.
 
-A @fig-situacoes-discriminacao ilustra esses três cenários lado a lado. Compare a separação limpa entre duas peças no painel (a) com o mascaramento por ruído em (b) e o agrupamento no mesmo patamar em (c).
+A @fig-situacoes-discriminacao ilustra três situações usando as mesmas duas peças, com valores de referência de 24,980 mm e 25,020 mm. Em (a) e (b), cada ponto representa uma leitura simulada. Em (c), um instrumento com incremento de 0,05 mm arredonda ambos os valores para a mesma indicação.
 
-![Três situações de discriminação. Em (a), o sistema separa com clareza peças diferentes. Em (b), a variabilidade excessiva espalha leituras da mesma peça. Em (c), a resolução grosseira agrupa peças distintas na mesma indicação.](images/fig-03-situacoes-discriminacao.png){#fig-situacoes-discriminacao fig-alt="Gráfico com três painéis lado a lado comparando situações de discriminação de um sistema de medição. O painel (a) mostra duas curvas estreitas e bem separadas para a Peça A e a Peça B em um sistema adequado. O painel (b) mostra uma curva vermelha larga indicando variabilidade excessiva com leituras dispersas da mesma peça. O painel (c) mostra um degrau laranja de resolução grosseira em que Peça 1 e Peça 2 recebem exatamente a mesma indicação."}
+![Três situações de discriminação: leituras bem separadas, leituras que se sobrepõem por excesso de variabilidade e dois valores de referência que geram uma mesma indicação por resolução grosseira.](images/fig-03-situacoes-discriminacao.svg){#fig-situacoes-discriminacao fig-alt="Três painéis. No primeiro, as leituras das peças A e B formam grupos separados. No segundo, os grupos se sobrepõem. No terceiro, os valores 24,980 e 25,020 mm convergem para a mesma indicação de 25,00 mm, com incremento de 0,05 mm."}
+
+No primeiro caso, o sistema consegue distinguir as peças nessas condições. Nos outros dois, essa capacidade é prejudicada, por motivos diferentes. Isso não significa que o primeiro sistema esteja automaticamente aprovado para qualquer aplicação.
 
 ## Calibração e MSA se complementam
 
 Calibração e MSA não são alternativas concorrentes. Elas respondem a perguntas diferentes e se completam nos dois sentidos.
 
 - **Calibração não substitui MSA.** Um equipamento calibrado em laboratório ainda pode produzir dados inadequados na linha quando peça, operador, fixação, temperatura ou resolução comprometem o uso real.
-- **MSA não substitui calibração.** Estudos de repetibilidade e reprodutibilidade avaliam a dispersão em torno da média gerada pelo próprio sistema. Sem calibração rastreável, o sistema pode repetir leituras com altíssima consistência e ainda errar de modo sistemático por estar descalibrado.
+- **MSA não substitui calibração.** Estudos de repetibilidade e reprodutibilidade avaliam a dispersão em torno da média gerada pelo próprio sistema. Um sistema pode repetir leituras com alta consistência e, ainda assim, apresentar um erro sistemático. Estudos de repetibilidade e reprodutibilidade, sozinhos, não demonstram rastreabilidade metrológica.
+
+A MSA é mais ampla que o Gage R&R (estudo de repetibilidade e reprodutibilidade). Ela também pode avaliar a tendência (desvio sistemático), a linearidade (como a tendência muda ao longo da faixa de medição), a estabilidade ao longo do tempo e a capacidade de distinguir peças.
 
 A @tbl-calibracao-msa sintetiza o papel de cada abordagem na prática industrial.
 
 | Aspecto | Calibração | MSA |
 |:---|:---|:---|
 | **Pergunta principal** | Qual é a relação entre as indicações e valores de padrões rastreáveis sob condições especificadas? | O sistema de medição produz dados adequados para a finalidade considerada? |
-| **Foco principal** | Relação metrológica entre indicação e referência do equipamento. | Comportamento e variabilidade do sistema de medição na aplicação real. |
+| **Foco principal** | Relação metrológica entre indicação e referência do equipamento. | Desempenho do processo de medição na aplicação real, incluindo efeitos sistemáticos e variabilidade. |
 | **Condições** | Condições especificadas e controladas para a calibração. | Condições definidas pelo estudo e representativas do uso real. |
 | **Operadores** | Não costumam ser o objeto direto da avaliação. | Podem constituir uma fonte relevante de variação a ser investigada. |
 | **Peças de produção** | Em geral utilizam-se padrões, não peças da linha. | Participam diretamente do estudo e influenciam a interpretação. |
-| **Resultado** | Erros de indicação, correções, rastreabilidade e incerteza de calibração. | Componentes de variação e diagnóstico do desempenho do sistema em uso. |
-| **Adequação ao uso** | Não é garantida automaticamente pelo certificado válido. | Avaliar a adequação à finalidade é o foco central da análise. |
+| **Resultado** | Relação entre referência e indicação, possíveis correções e incerteza de calibração. | Diagnóstico de desempenho, incluindo componentes de variação, tendência ou estabilidade, conforme o estudo. |
+| **Adequação ao uso** | Não é garantida automaticamente pela calibração. | Avaliar a adequação à finalidade é o foco central da análise. |
 
 : Comparação prática entre calibração e MSA. {#tbl-calibracao-msa tbl-colwidths="[22,39,39]"}
 
@@ -126,9 +135,9 @@ A @tbl-calibracao-msa sintetiza o papel de cada abordagem na prática industrial
 Antes de liberar um lote, ajustar uma máquina ou investigar uma reclamação, passe o processo por este roteiro breve.
 
 1. **O certificado foi interpretado frente ao critério da aplicação?** Avalie erro de indicação, incerteza e faixa calibrada, não apenas a data da etiqueta.
-2. **As peças chegam em condição térmica e geométrica controlada?** Confira temperatura, limpeza, rebarbas e possíveis erros de forma como ovalização ou conicidade.
+2. **As peças chegam em condição térmica e geométrica controlada?** Confira temperatura, limpeza, rebarbas e se a posição e a direção de medição correspondem à característica especificada.
 3. **Os operadores aplicam o mesmo posicionamento e a mesma força de contato?** Verifique fixação padronizada e uso consistente da catraca ou do dispositivo de força constante.
-4. **Resolução e dispersão são compatíveis com a decisão?** Confirme se o sistema distingue diferenças relevantes frente à tolerância do produto ou à variação real do processo.
+4. **O desempenho é compatível com a decisão?** Considere tendência, dispersão, resolução e incerteza, além da tolerância do produto ou da variação real do processo.
 5. **Há evidência de desempenho nas condições reais de uso?** Se a única garantia ainda for o certificado de laboratório, existe um ponto cego entre o instrumento e a decisão industrial.
 
 ::: {.callout-tip title="Dica prática"}
@@ -143,15 +152,23 @@ Quando essa variabilidade do sistema atua perto dos limites de especificação, 
 
 ## Referências e fontes
 
-- **JCGM 200:2012.** *International Vocabulary of Metrology — Basic and general concepts and associated terms (VIM)*, 3ª edição. [DOI: 10.59161/JCGM200-2012](https://doi.org/10.59161/JCGM200-2012). [Definição de calibração no VIM](https://jcgm.bipm.org/vim/en/2.39.html) e [definição de rastreabilidade metrológica no VIM](https://jcgm.bipm.org/vim/en/2.41.html).
+- **JCGM 200:2012.** *International Vocabulary of Metrology — Basic and general concepts and associated terms (VIM)*, 3ª edição. [DOI: 10.59161/JCGM200-2012](https://doi.org/10.59161/JCGM200-2012). [Definição de calibração no VIM](https://jcgm.bipm.org/vim/en/2.39.html) e [definição de rastreabilidade metrológica no VIM](https://jcgm.bipm.org/vim/en/2.41.html); [sistema de medição](https://jcgm.bipm.org/vim/en/3.2.html).
 
 - **JCGM 100:2008(E).** *Evaluation of measurement data — Guide to the expression of uncertainty in measurement (GUM).* [DOI: 10.59161/JCGM100-2008E](https://doi.org/10.59161/JCGM100-2008E).
+
+- **AIAG (2010).** *Measurement Systems Analysis (MSA)*, 4ª edição. [Manual MSA](https://www.aiag.org/training-and-resources/manuals/details/MSA-4).
+
+- **ISO 1:2022.** [Temperatura de referência para especificação de propriedades geométricas e dimensionais](https://www.iso.org/standard/80702.html).
+
+- **ISO/IEC 17025:2017.** [Requisitos gerais para a competência de laboratórios de ensaio e calibração](https://www.iso.org/standard/17025), itens 6.4.6 e 7.8.4.3.
+
+- **JCGM 106:2012.** *The role of measurement uncertainty in conformity assessment*. [DOI: 10.59161/JCGM106-2012](https://doi.org/10.59161/JCGM106-2012).
 
 - **Silva Neto, J. C.** *Metrologia e Controle Dimensional*. Rio de Janeiro: Elsevier, 2012. ISBN 978-85-352-5579-9.
 
 - **Montgomery, D. C.** *Introduction to Statistical Quality Control*. 6ª edição. Hoboken, NJ: John Wiley & Sons, 2009.
 
-- **Soares, W. O. S.; Peruchi, R. S.; Silva, R. A. V.; Rotella Junior, P.** Gage R&R Studies in Measurement System Analysis: A Systematic Literature Review. *Quality Engineering*, v. 34, n. 3, p. 382–403, 2022.
+- **Soares, W. O. S.; Peruchi, R. S.; Silva, R. A. V.; Rotella Junior, P.** Gage R&R Studies in Measurement System Analysis: A Systematic Literature Review. *Quality Engineering*, v. 34, n. 3, p. 382–403, 2022. [DOI: 10.1080/08982112.2022.2069505](https://doi.org/10.1080/08982112.2022.2069505).
 
 ## Leia mais
 
