@@ -135,3 +135,4 @@ Monitoring results and documenting interval reviews can help avoid both unnecess
 - [Critical Review of Calibration Certificates: A Practical Guide](../analise-critica-certificados-calibracao/index.qmd)
 - [Accuracy vs Precision: What Is the Difference and Why Does It Matter in Measurement?](../exatidao-e-precisao/index.qmd)
 - [Uncertainty Estimation in Linear Regression: A Practical Guide with Python](../incerteza-regressao-linear-python/index.qmd)
+- [A Calibrated Instrument: Is That Enough to Trust Your Measurements?](../instrumento-calibrado-basta-confiar-medicoes/index.qmd)

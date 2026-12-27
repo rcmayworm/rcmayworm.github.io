@@ -135,3 +135,4 @@ O acompanhamento dos resultados e a revisão documentada dos intervalos ajudam a
 - [Análise Crítica de Certificados de Calibração: um guia prático](../analise-critica-certificados-calibracao/index.qmd)
 - [Exatidão x Precisão: Qual a Diferença e Por Que Importa na Medição?](../exatidao-e-precisao/index.qmd)
 - [Estimativa de Incerteza em Regressões Lineares: Um Guia Prático com Python](../incerteza-regressao-linear-python/index.qmd)
+- [Instrumento calibrado: isso basta para confiar nas medições?](../instrumento-calibrado-basta-confiar-medicoes/index.qmd)

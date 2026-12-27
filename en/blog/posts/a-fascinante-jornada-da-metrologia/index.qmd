@@ -123,3 +123,4 @@ The history of metrology reflects human progress, from rudimentary measurements 
 - [Accuracy vs Precision: What Is the Difference and Why Does It Matter in Measurement?](../exatidao-e-precisao/index.qmd)
 - [Uncertainty Estimation in Linear Regression: A Practical Guide with Python](../incerteza-regressao-linear-python/index.qmd)
 - [How to Determine Calibration Intervals for Measuring Equipment](../intervalos-entre-calibracoes/index.qmd)
+- [A Calibrated Instrument: Is That Enough to Trust Your Measurements?](../instrumento-calibrado-basta-confiar-medicoes/index.qmd)

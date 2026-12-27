@@ -78,8 +78,8 @@ for rel in pages + tuple(f"blog/posts/{slug}/index.qmd" for slug in published_po
             if "{#" + tag not in body:
                 errors.append(f"Lost cross-reference anchor: en/{rel} {tag}")
 
-if len(published_posts) != 5:
-    errors.append(f"Expected 5 published blog posts, got {len(published_posts)}")
+if len(published_posts) != 6:
+    errors.append(f"Expected 6 published blog posts, got {len(published_posts)}")
 if errors:
     print("FAILED bilingual validation:")
     print("\n".join("- " + e for e in errors))

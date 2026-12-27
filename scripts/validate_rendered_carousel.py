@@ -30,7 +30,7 @@ assert {'blog-prev', 'blog-next'}.issubset(parser.ids), 'Botões do carrossel n�
 assert any(i in parser.ids for i in ('listing-home-blog-listing', 'home-blog-listing')), 'Identificador da listagem diferente do esperado'
 assert any({'list', 'grid'}.issubset(cs) or 'quarto-listing-grid' in cs for cs in parser.classes), 'Grid do Quarto não encontrado'
 blog_links = {href for href in parser.links if 'blog/posts/' in href}
-assert len(blog_links) >= 5, f'Esperados ao menos cinco artigos; encontrados {len(blog_links)}'
+assert len(blog_links) >= 6, f'Esperados ao menos seis artigos; encontrados {len(blog_links)}'
 assert 'home-blog.js' in text and 'home-enhancements.css' in text, 'Recursos do carrossel não vinculados'
 assert Path('_site/home-blog.js').is_file(), 'JavaScript do carrossel não publicado'
 assert Path('_site/home-enhancements.css').is_file(), 'CSS do carrossel não publicado'
@@ -47,6 +47,7 @@ SLUGS = {
     "analise-critica-certificados-calibracao",
     "exatidao-e-precisao",
     "incerteza-regressao-linear-python",
+    "instrumento-calibrado-basta-confiar-medicoes",
     "intervalos-entre-calibracoes",
 }
 
@@ -92,4 +93,4 @@ for lang, location in (('pt', 'index.html'), ('en', 'en/index.html')):
     assert len(urls) == len(SLUGS) and set(urls) == expected, (
         f'Home {lang}: lista incorreta de artigos: {urls}'
     )
-    print(f'OK: home {lang} contém exatamente cinco artigos do idioma correto.')
+    print(f'OK: home {lang} contém exatamente {len(SLUGS)} artigos do idioma correto.')

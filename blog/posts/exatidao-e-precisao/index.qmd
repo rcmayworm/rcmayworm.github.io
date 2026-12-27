@@ -174,3 +174,4 @@ Por fim, a avaliação da **incerteza de medição** complementa essa análise e
 - **Exatidão x Precisão: Qual a Diferença e Por Que Importa na Medição?** *(este artigo)*
 - [Estimativa de Incerteza em Regressões Lineares: Um Guia Prático com Python](../incerteza-regressao-linear-python/index.qmd)
 - [Como Determinar os Intervalos Entre Calibrações dos Equipamentos de Medição](../intervalos-entre-calibracoes/index.qmd)
+- [Instrumento calibrado: isso basta para confiar nas medições?](../instrumento-calibrado-basta-confiar-medicoes/index.qmd)

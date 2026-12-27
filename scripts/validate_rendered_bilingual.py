@@ -11,6 +11,7 @@ POSTS = [
     "analise-critica-certificados-calibracao",
     "exatidao-e-precisao",
     "incerteza-regressao-linear-python",
+    "instrumento-calibrado-basta-confiar-medicoes",
     "intervalos-entre-calibracoes",
 ]
 
@@ -54,4 +55,4 @@ for flag in ("br.svg", "england.svg"):
 for home_path in (SITE / "index.html", SITE / "en/index.html"):
     home_html = home_path.read_text(encoding="utf-8")
     assert 'academic-hero--profile' in home_html, f"Home layout missing: {home_path}"
-print("OK: English HTML, five translated blog posts, flags, language tags, images and original routes.")
+print(f"OK: English HTML, {len(POSTS)} translated blog posts, flags, language tags, images and original routes.")

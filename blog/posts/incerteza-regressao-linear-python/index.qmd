@@ -364,3 +364,4 @@ Seja na calibração de sensores, na análise de dados experimentais ou no contr
 - [Exatidão x Precisão: Qual a Diferença e Por Que Importa na Medição?](../exatidao-e-precisao/index.qmd)
 - **Estimativa de Incerteza em Regressões Lineares: Um Guia Prático com Python** *(este artigo)*
 - [Como Determinar os Intervalos Entre Calibrações dos Equipamentos de Medição](../intervalos-entre-calibracoes/index.qmd)
+- [Instrumento calibrado: isso basta para confiar nas medições?](../instrumento-calibrado-basta-confiar-medicoes/index.qmd)

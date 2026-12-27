@@ -1,0 +1,163 @@
+---
+title: "A Calibrated Instrument: Is That Enough to Trust Your Measurements?"
+author: "Ruan Mayworm"
+date: 2026-12-27
+date-modified: 2026-12-27
+description: "Understand why an instrument with a valid calibration certificate can still produce inadequate production data, and how calibration and MSA complement each other."
+categories:
+  - Metrology
+  - MSA
+  - Calibration
+  - Quality Management
+image: /blog/posts/instrumento-calibrado-basta-confiar-medicoes/images/capa.webp
+image-alt: "Technical illustration of a digital micrometre measuring a cylindrical steel pin alongside a calibration certificate, gauge block and icons for temperature, operator and measurement variability"
+draft: false
+toc: true
+execute:
+  eval: false
+---
+
+<img src="../../../../blog/posts/instrumento-calibrado-basta-confiar-medicoes/images/capa.webp" alt="Technical illustration of a digital micrometre measuring a cylindrical steel pin, accompanied by a calibration certificate, a gauge block and icons representing temperature, operator and measurement variability." style="width: 100%; height: auto;" loading="eager" decoding="async">
+
+On the factory floor, one scene repeats itself constantly. A digital micrometre returns from calibration with a recent certificate and a green sticker on its case. Even so, the morning shift accepts parts that the afternoon shift rejects, and batches approved in the machining cell fail during final assembly.
+
+When that happens, the first instinct is usually to check the expiry date on the calibration certificate. If the date is valid, suspicion shifts immediately to the machine or the cutting tool. That automatic link between an up-to-date certificate and reliable data breaks down precisely where industrial decisions matter most.
+
+The direct answer is straightforward. **Keeping an instrument calibrated is essential, but it is not enough to guarantee that measurement data are suitable for a given application.** Recognising that boundary does not diminish the value of calibration. It simply shows why calibration must work alongside **Measurement Systems Analysis (MSA)** before supporting product acceptance or process adjustments.
+
+## What calibration actually tells us
+
+According to the **International Vocabulary of Metrology (VIM)**, calibration is an operation performed under specified conditions that establishes a relation between quantity values with measurement uncertainties provided by measurement standards and the corresponding indications of an instrument, also with associated uncertainties. In a second step, that information is used to establish a relation for obtaining a measurement result from an indication.
+
+In industrial practice, calibration answers a clearly defined question. It tells us how far the device deviates from traceable references, what uncertainty accompanies that verification and across which measuring range that behaviour was evaluated. Without those figures, any reading on the display loses its link to reliable metrological references.
+
+Yet **filing a valid certificate is very different from interpreting its results**. Checking only the sticker date does not reveal whether the indication error and declared uncertainty fit the acceptance criterion of your application, nor does it confirm that the calibrated range covers the dimensions measured on the line. That critical assessment is the first step in metrological management, as detailed in our guide to [critical review of calibration certificates](../analise-critica-certificados-calibracao/index.qmd).
+
+Two frequent misconceptions also deserve quick clarification.
+
+- **Calibration is not adjustment.** Calibration characterises the behaviour of the device against a reference standard without necessarily modifying it. Adjustment is a separate operation that alters the instrument to provide prescribed indications. A device can return calibrated from a laboratory and still require correction or repair.
+- **Traceability does not guarantee fitness for purpose.** The VIM explicitly notes that metrological traceability of a measurement result does not by itself ensure that its measurement uncertainty is adequate for a given purpose, nor does it guarantee the absence of human mistakes.
+
+::: {.callout-important title="Metrological alert"}
+A valid calibration certificate characterises the instrument under the specified conditions of the laboratory test. By itself, it does not prove that data collected on the shop floor are adequate to accept parts or control a process.
+:::
+
+## What changes between the laboratory and production
+
+Laboratory calibration takes place in a tightly controlled setting. In a dimensional laboratory, the temperature stays close to 20 °C, the instrument measures rigid standards with virtually ideal geometry and a trained metrologist performs every reading.
+
+On the production line, the entire context changes. Real components lack the ideal geometry of a gauge block, ambient conditions fluctuate across the day and different operators inspect parts under throughput pressure. Five practical influences commonly dominate that transition.
+
+- **Temperature.** Parts leaving a grinding or turning machine still hold heat from cutting and coolant. Holding the frame of a micrometre for prolonged periods also transfers hand warmth and causes thermal expansion.
+- **Positioning and fixturing.** Without a standardised support, small tilts of the workpiece relative to the anvils alter the reading. On thin-walled parts, clamping force itself can elastically deform the geometry during inspection.
+- **Contact force.** One operator consistently uses the constant-force ratchet thimble, while another tightens the spindle directly by hand. Even with an intact, calibrated device, their readings diverge systematically.
+- **Workpiece condition.** Out-of-roundness, taper, surface roughness and machining marks change the indicated value depending on the chosen point and orientation.
+- **Procedure execution.** Pre-measurement cleaning, contact location and reading habits vary easily across shifts whenever the method is neither standardised nor trained consistently.
+
+### When less than 1% of variation comes from the instrument
+
+To see the scale of this contrast without heavy equations, consider an illustrative scenario typical of precision machining. A cylindrical grinding cell produces hardened steel pins with a nominal diameter of 25.000 mm and a total tolerance of 50 µm (from 24.975 mm to 25.025 mm). In-line inspection uses a digital micrometre with 1 µm resolution, freshly calibrated at 20 °C and well within laboratory limits.
+
+On the shop floor, however, pins reach the inspection bench still warm at 32 °C, exhibit an average out-of-roundness of 7 µm measured without defined angular orientation and are supported by hand across three operators without a fixture. Under these operating conditions, the measurement process uncertainty jumps **almost ninefold** compared with the isolated instrument evaluated in the laboratory.
+
+@fig-fontes-variancia breaks down each source's share of the total variance in that process. Notice the contrast between the bottom bar, tied to the calibrated instrument, and the four upper bars driven by real shop-floor conditions.
+
+![Percentage breakdown of variance in the illustrative 25.000 mm steel pin scenario. Over 99% of total variance stems from shop-floor operating conditions, while less than 1% comes from the isolated calibrated instrument.](images/fig-01-variance-sources.png){#fig-fontes-variancia fig-alt="Horizontal bar chart showing the percentage share of each source in the measurement process variance for the illustrative 25.000 mm steel pin scenario. Workpiece temperature accounts for 58.4%, out-of-roundness and form for 24.8%, operators and part-operator interaction for 10.9%, repeatability on the real workpiece for 4.9% and the calibrated instrument for less than 1% (0.99%)."}
+
+Workpiece temperature alone accounts for **58.4%** of the observed variance. Next come out-of-roundness and workpiece form (**24.8%**), differences among operators and their interaction with parts (**10.9%**) and repeatability on the real workpiece (**4.9%**). The combined contributions inherited from the calibrated instrument (reference standard, bias and linearity) represent **less than 1%** (0.99%).
+
+The calibration was not wrong. It simply had no way to see a hot pin, geometric form error or inconsistent hand pressure at the inspection bench.
+
+## A measuring instrument is not a measurement system
+
+The VIM distinguishes between a **measuring instrument** (the physical device used to make measurements) and a **measuring system** (the set of instruments and other elements assembled to generate measurement results). In MSA practice, this systemic perspective is captured by the **SWIPE** model, standing for *Standard, Workpiece, Instrument, Person/Procedure and Environment*.
+
+Together with fixturing and software whenever present, those six pillars jointly produce every observed value. @fig-modelo-swipe places the measurement result at the centre and shows that the instrument is only one of six interacting inputs.
+
+![SWIPE model of sources of metrological variation. The measurement result at the centre arises from the interaction of Standard, Workpiece, Instrument, Operator, Procedure and Environment.](images/fig-02-swipe-model.svg){#fig-modelo-swipe fig-alt="Conceptual diagram of the SWIPE model in English showing the central Measurement Result circle receiving converging arrows from six factors: Standard, Workpiece, Instrument, Operator, Procedure and Environment."}
+
+This broader view explains why **replacing the instrument with a more expensive model rarely solves a misdiagnosed problem**. If the plant swapped the micrometre in the steel-pin scenario for a costly bench gauge while continuing to measure hot parts at 32 °C without angular orientation control, almost all of the variance would remain intact.
+
+In the illustrative 25.000 mm pin scenario, the decisive improvement came without buying a new instrument. Three targeted actions on the measurement process resolved the issue.
+
+1. Thermal stabilisation on a cooling chute before the inspection bench.
+2. A V-block fixture with an axial stop and standardised readings along two orthogonal directions at 90°.
+3. Operator training focused on exclusive use of the constant-force ratchet thimble.
+
+With the very same calibrated micrometre, operational uncertainty dropped sharply and the measurement process became fit for inspection.
+
+## Fitness for purpose depends on the decision
+
+Even when environment and procedure are well controlled, a calibrated device can still be inadequate for another reason. **Metrological suitability is not a fixed property of the hardware, but a relationship between the measurement system and the intended decision.**
+
+The same calibrated calliper can easily handle a feature with a 1.0 mm tolerance and fail completely on a 0.05 mm tolerance. Requirements also shift with the purpose of the data. In **product acceptance**, readings are judged against specification limits. In **process control**, the system must detect gradual tool wear and real part-to-part shifts before defects occur.
+
+To judge whether the system is up to the job, it helps to separate two dimensions introduced in our post on [accuracy and precision](../exatidao-e-precisao/index.qmd). **Location** reflects systematic behaviour, showing whether the mean of repeated readings matches the reference or displays a **bias**. **Dispersion** reflects how widely repeated readings scatter under defined conditions. Under the VIM, **accuracy** and **trueness** are qualitative concepts rather than single numbers. In practice, we quantify measurement error, bias, standard deviation and uncertainty.
+
+A third condition is often overlooked, namely **resolution and discrimination**. A calibrated instrument may still have increments too coarse to separate physically distinct parts, grouping continuous variation into a few flat steps. The opposite trap is equally deceptive. Displaying extra decimal places does not improve discrimination if system variability far exceeds the last digit shown.
+
+@fig-situacoes-discriminacao compares these three situations side by side. Contrast the clean separation between two parts in panel (a) with noise masking in panel (b) and step grouping in panel (c).
+
+![Three discrimination scenarios. In (a), the system cleanly separates distinct parts. In (b), excessive variability spreads repeated readings of the same part. In (c), coarse resolution assigns distinct parts to the same reading.](images/fig-03-discrimination-situations.png){#fig-situacoes-discriminacao fig-alt="Three side-by-side panels comparing measurement system discrimination. Panel (a) shows two narrow, well-separated curves for Part A and Part B in an adequate system. Panel (b) shows a wide red curve representing excessive variability with scattered readings of the same part. Panel (c) shows an orange coarse-resolution step in which Part 1 and Part 2 receive the same indicated value."}
+
+## Calibration and MSA complement each other
+
+Calibration and MSA are not competing alternatives. They answer different questions and protect measurement reliability in both directions.
+
+- **Calibration does not replace MSA.** An instrument calibrated in a laboratory can still yield unusable shop-floor data when parts, operators, fixtures, temperature or coarse resolution undermine actual operation.
+- **MSA does not replace calibration.** Repeatability and reproducibility studies evaluate spread around the system's own average. Without traceable calibration, a system can repeat readings with impressive consistency and still miss the true value systematically because it has drifted out of calibration.
+
+@tbl-calibracao-msa summarises how the two disciplines work together in industrial practice.
+
+| Aspect | Calibration | MSA |
+|:---|:---|:---|
+| **Core question** | What is the relation between instrument indications and traceable reference standards under specified conditions? | Does the measurement system produce data adequate for the intended decision? |
+| **Primary focus** | Metrological relationship between indication and reference for the device. | Behaviour and variability of the measurement system in real use. |
+| **Evaluation conditions** | Specified and controlled calibration conditions. | Study conditions representative of actual shop-floor or laboratory operation. |
+| **Role of operators** | Not typically the direct subject of evaluation. | May represent a major source of variation to be quantified. |
+| **Role of production parts** | Reference standards are typically measured rather than line parts. | Real parts take part directly and shape interpretation. |
+| **Main output** | Indication errors, corrections, traceability and calibration uncertainty. | Variance components and diagnostic evidence of in-use performance. |
+| **Fitness for purpose** | Not automatically established by holding a valid certificate. | Assessing fitness for the intended purpose is the central goal. |
+
+: Practical comparison between calibration and MSA. {#tbl-calibracao-msa tbl-colwidths="[22,39,39]"}
+
+### Five questions before trusting measurement data
+
+Before releasing a batch, adjusting a machine or investigating a customer complaint, run your measurement process through this brief checklist.
+
+1. **Has the certificate been interpreted against the application criterion?** Check indication error, uncertainty and calibrated range rather than only the expiry date.
+2. **Do parts reach the gauge in a controlled thermal and geometric state?** Verify part temperature, cleanliness, burrs and potential form errors such as out-of-roundness or taper.
+3. **Do all operators apply the same positioning and contact force?** Confirm standardised fixturing and consistent use of constant-force ratchets or stops.
+4. **Are resolution and dispersion compatible with the decision?** Ensure the system clearly distinguishes meaningful differences relative to product tolerance or real process variation.
+5. **Is there evidence of performance under actual operating conditions?** If a laboratory calibration certificate is the only proof on file, an important blind spot remains between the instrument and the industrial decision.
+
+::: {.callout-tip title="Practical tip"}
+When reviewing a calibration certificate, do not stop at asking "is the instrument calibrated?". Take the next step and ask whether, with this device, this method, these parts, these operators and this environment, the resulting data are genuinely fit for the decision you need to make.
+:::
+
+## The next step towards safer decisions
+
+Separating an instrument's laboratory behaviour from the performance of the full measurement system on the production line prevents two costly mistakes. The first is buying pricier equipment when the root cause sits in temperature, fixturing or procedure. The second is adjusting processes or scrapping parts in response to measurement noise mistaken for real manufacturing variation.
+
+When measurement variability operates close to specification limits, its effect on scrap costs and customer complaints surfaces quickly. In the next article in this series, we will examine that exact risk by asking **can a good part be rejected by the measurement process?**
+
+## References and Sources
+
+- **JCGM 200:2012.** *International Vocabulary of Metrology — Basic and general concepts and associated terms (VIM)*, 3rd edition. [DOI: 10.59161/JCGM200-2012](https://doi.org/10.59161/JCGM200-2012). [VIM definition of calibration](https://jcgm.bipm.org/vim/en/2.39.html) and [VIM definition of metrological traceability](https://jcgm.bipm.org/vim/en/2.41.html).
+
+- **JCGM 100:2008(E).** *Evaluation of measurement data — Guide to the expression of uncertainty in measurement (GUM).* [DOI: 10.59161/JCGM100-2008E](https://doi.org/10.59161/JCGM100-2008E).
+
+- **Silva Neto, J. C.** *Metrologia e Controle Dimensional*. Rio de Janeiro: Elsevier, 2012. ISBN 978-85-352-5579-9 (in Portuguese).
+
+- **Montgomery, D. C.** *Introduction to Statistical Quality Control*. 6th edition. Hoboken, NJ: John Wiley & Sons, 2009.
+
+- **Soares, W. O. S.; Peruchi, R. S.; Silva, R. A. V.; Rotella Junior, P.** Gage R&R Studies in Measurement System Analysis: A Systematic Literature Review. *Quality Engineering*, vol. 34, no. 3, pp. 382–403, 2022.
+
+## Further Reading
+
+- [The Fascinating Journey of Metrology: From Antiquity to the Present Day](../a-fascinante-jornada-da-metrologia/index.qmd)
+- [Critical Review of Calibration Certificates: A Practical Guide](../analise-critica-certificados-calibracao/index.qmd)
+- [Accuracy vs Precision: What Is the Difference and Why Does It Matter in Measurement?](../exatidao-e-precisao/index.qmd)
+- [Uncertainty Estimation in Linear Regression: A Practical Guide with Python](../incerteza-regressao-linear-python/index.qmd)
+- [How to Determine Calibration Intervals for Measuring Equipment](../intervalos-entre-calibracoes/index.qmd)
+- **A Calibrated Instrument: Is That Enough to Trust Your Measurements?** *(this article)*

@@ -10,6 +10,7 @@ SLUGS = [
     "analise-critica-certificados-calibracao",
     "exatidao-e-precisao",
     "incerteza-regressao-linear-python",
+    "instrumento-calibrado-basta-confiar-medicoes",
     "intervalos-entre-calibracoes",
 ]
 errors = []
@@ -74,11 +75,13 @@ for locale in ("pt", "en"):
             "analise-critica-certificados-calibracao",
             "exatidao-e-precisao",
             "incerteza-regressao-linear-python",
+            "instrumento-calibrado-basta-confiar-medicoes",
         ], "10.59161/JCGM100-2008E"),
         ("JCGM 200:2012", [
             "a-fascinante-jornada-da-metrologia",
             "analise-critica-certificados-calibracao",
             "exatidao-e-precisao",
+            "instrumento-calibrado-basta-confiar-medicoes",
         ], "10.59161/JCGM200-2012"),
         ("BIPM", [
             "a-fascinante-jornada-da-metrologia",
