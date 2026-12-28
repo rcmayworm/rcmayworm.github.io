@@ -2,8 +2,8 @@
 title: "Instrumento calibrado: isso basta para confiar nas medições?"
 author: "Ruan Mayworm"
 date: 2026-12-27
-date-modified: 2026-12-27
-description: "Entenda por que um instrumento com calibração em dia ainda pode gerar dados inadequados na produção e como calibração e MSA se complementam."
+date-modified: 2026-12-28
+description: "Entenda por que um instrumento calibrado pode gerar dados inadequados na produção e como a calibração e o MSA se complementam."
 categories:
   - Metrologia
   - MSA
@@ -65,9 +65,9 @@ Só a diferença de temperatura já pode ser relevante: um pino de aço de 25 mm
 
 Outro detalhe: se a peça é ovalizada, medir em direções diferentes pode significar medir diâmetros realmente diferentes. Por isso, é necessário definir o **mensurando**, ou seja, aquilo que se pretende medir. Neste exemplo, imagine que o objetivo seja determinar um diâmetro local, em uma posição e direção especificadas, referido a 20 °C.
 
-A @fig-fontes-variancia apresenta um orçamento de incerteza simplificado e hipotético para essa situação. Ele mostra como as condições de uso podem pesar mais do que a contribuição associada à calibração.
+A @fig-fontes-variancia apresenta um balanço de incerteza simplificado e hipotético para essa situação. Ele mostra como as condições de uso podem pesar mais do que a contribuição associada à calibração.
 
-![Exemplo hipotético de contribuições para a incerteza de medição. Os percentuais representam parcelas da incerteza-padrão combinada ao quadrado, e não resultados de um estudo real.](images/fig-01-fontes-variancia.svg){#fig-fontes-variancia fig-alt="Gráfico de barras com contribuições hipotéticas: posicionamento e forma, 44,4%; efeitos térmicos residuais, 25%; força de contato, 25%; repetibilidade residual, 2,8%; calibração, 2,8%. Incerteza-padrão combinada de 3,0 micrômetros."}
+![Exemplo hipotético de contribuições para a incerteza de medição.](images/fig-01-fontes-variancia.svg){#fig-fontes-variancia fig-alt="Gráfico de barras com contribuições hipotéticas: posicionamento e forma, 44,4%; efeitos térmicos residuais, 25%; força de contato, 25%; repetibilidade residual, 2,8%; calibração, 2,8%. Incerteza-padrão combinada de 3,0 micrômetros."}
 
 Neste exemplo, a incerteza-padrão combinada é de 3,0 µm, seis vezes a contribuição da calibração, de 0,5 µm. **Os números são inventados para fins didáticos**, não medidos em uma fábrica. Os efeitos conhecidos são considerados corrigidos quando aplicável, e as parcelas restantes foram supostas independentes, sem dupla contagem. Os percentuais vêm dos quadrados das contribuições individuais mostradas no gráfico. Não se trata de um estudo de Gage R&R nem de uma comprovação de que o processo atende à tolerância.
 
@@ -83,7 +83,7 @@ Em português, o modelo lembra que o resultado pode ser influenciado por seis el
 
 Essa perspectiva explica por que **trocar o instrumento por outro mais caro nem sempre resolve o problema**. Se a fábrica substituísse o micrômetro, mas continuasse medindo peças quentes e sem controlar a posição e a força de contato, importantes fontes de incerteza permaneceriam.
 
-No exemplo dos pinos, três ações poderiam melhorar as medições sem comprar outro instrumento:
+No exemplo dos pinos, três ações poderiam melhorar as medições sem a necessidade de comprar outro instrumento:
 
 1. Aguardar a estabilização térmica das peças antes da inspeção, ou aplicar uma correção térmica adequada.
 2. Padronizar o apoio e a posição de medição conforme a característica dimensional especificada. Se necessário, medir em outras direções para investigar a forma da peça.

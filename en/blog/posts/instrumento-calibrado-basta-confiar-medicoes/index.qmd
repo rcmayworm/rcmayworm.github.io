@@ -2,8 +2,8 @@
 title: "A Calibrated Instrument: Is That Enough to Trust Your Measurements?"
 author: "Ruan Mayworm"
 date: 2026-12-27
-date-modified: 2026-12-27
-description: "Understand why an instrument with an up-to-date calibration can still produce inadequate production data, and how calibration and MSA complement each other."
+date-modified: 2026-12-28
+description: "Understand why a calibrated instrument can produce inadequate measurement data in production and how calibration and MSA complement each other."
 categories:
   - Metrology
   - MSA
@@ -67,7 +67,7 @@ There is another detail: if a part is out of round, measuring in different direc
 
 @fig-fontes-variancia shows a simplified hypothetical uncertainty budget for this situation. It illustrates how in-use conditions may outweigh the contribution associated with calibration.
 
-![Hypothetical contributions to measurement uncertainty. The percentages are shares of the squared combined standard uncertainty, not results of a real study.](images/fig-01-variance-sources.svg){#fig-fontes-variancia fig-alt="Bar chart of hypothetical contributions: positioning and form, 44.4%; residual thermal effects, 25%; contact force, 25%; residual repeatability, 2.8%; calibration, 2.8%. Combined standard uncertainty of 3.0 micrometres."}
+![Hypothetical example of contributions to measurement uncertainty.](images/fig-01-variance-sources.svg){#fig-fontes-variancia fig-alt="Bar chart of hypothetical contributions: positioning and form, 44.4%; residual thermal effects, 25%; contact force, 25%; residual repeatability, 2.8%; calibration, 2.8%. Combined standard uncertainty of 3.0 micrometres."}
 
 In this example, the combined standard uncertainty is 3.0 µm, six times the 0.5 µm contribution from calibration. **The numbers are invented for teaching purposes**, not measured in a factory. Known effects are assumed corrected where applicable, and the remaining contributions are assumed independent, without double counting. The percentages come from the squares of the individual contributions shown in the chart. This is neither a Gage R&R study nor proof that the process meets the tolerance.
 
@@ -83,7 +83,7 @@ These six major elements may influence the result, including fixturing and softw
 
 This broader view explains why **replacing an instrument with a more expensive model does not always solve the problem**. If the factory replaced the micrometre but continued to measure hot parts without controlling positioning and contact force, important sources of uncertainty would remain.
 
-In the steel-pin example, three actions could improve measurements without buying another instrument:
+In the steel-pin example, three actions could improve measurements without the need to purchase another instrument:
 
 1. Allow the parts to reach thermal equilibrium before inspection, or apply an appropriate thermal correction.
 2. Standardise the support and measurement position according to the specified dimensional characteristic. If necessary, measure in other directions to investigate part form.
