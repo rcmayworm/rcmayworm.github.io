@@ -75,7 +75,7 @@ A ideia é simples: a calibração caracteriza o instrumento, mas não contempla
 
 ## Instrumento de medição não é sistema de medição
 
-O VIM distingue **instrumento de medição** (dispositivo utilizado para realizar medições) de **sistema de medição** (um ou mais instrumentos e, quando necessários, dispositivos auxiliares). Na MSA industrial, a análise se estende ao processo de medição como um todo. Uma forma de organizar suas influências é o modelo **SWIPE**, sigla dos termos em inglês *Standard, Workpiece, Instrument, Person/Procedure e Environment*.
+O VIM distingue **instrumento de medição** (dispositivo utilizado para realizar medições) de **sistema de medição** (um ou mais instrumentos e, quando necessários, dispositivos auxiliares). No MSA industrial, a análise se estende ao processo de medição como um todo. Uma forma de organizar suas influências é o modelo **SWIPE**, sigla dos termos em inglês *Standard, Workpiece, Instrument, Person/Procedure e Environment*.
 
 Em português, o modelo lembra que o resultado pode ser influenciado por seis elementos principais, incluindo também a fixação e o software quando aplicáveis. A @fig-modelo-swipe coloca o resultado da medição no centro e mostra que o instrumento é apenas uma das seis entradas do processo.
 
@@ -109,12 +109,12 @@ No primeiro caso, o sistema consegue distinguir as peças nessas condições. No
 
 ## Calibração e MSA se complementam
 
-Calibração e MSA não são alternativas concorrentes. Elas respondem a perguntas diferentes e se completam nos dois sentidos.
+Calibração e MSA não são alternativas concorrentes. As duas abordagens respondem a perguntas diferentes e se complementam.
 
 - **Calibração não substitui MSA.** Um equipamento calibrado em laboratório ainda pode produzir dados inadequados na linha quando peça, operador, fixação, temperatura ou resolução comprometem o uso real.
 - **MSA não substitui calibração.** Estudos de repetibilidade e reprodutibilidade avaliam a dispersão em torno da média gerada pelo próprio sistema. Um sistema pode repetir leituras com alta consistência e, ainda assim, apresentar um erro sistemático. Estudos de repetibilidade e reprodutibilidade, sozinhos, não demonstram rastreabilidade metrológica.
 
-A MSA é mais ampla que o Gage R&R (estudo de repetibilidade e reprodutibilidade). Ela também pode avaliar a tendência (desvio sistemático), a linearidade (como a tendência muda ao longo da faixa de medição), a estabilidade ao longo do tempo e a capacidade de distinguir peças.
+O MSA é mais amplo que o Gage R&R (estudo de repetibilidade e reprodutibilidade). Ele também pode avaliar a tendência (desvio sistemático), a linearidade (como a tendência muda ao longo da faixa de medição), a estabilidade ao longo do tempo e a capacidade de distinguir peças.
 
 A @tbl-calibracao-msa sintetiza o papel de cada abordagem na prática industrial.
 
@@ -125,30 +125,32 @@ A @tbl-calibracao-msa sintetiza o papel de cada abordagem na prática industrial
 | **Condições** | Condições especificadas e controladas para a calibração. | Condições definidas pelo estudo e representativas do uso real. |
 | **Operadores** | Não costumam ser o objeto direto da avaliação. | Podem constituir uma fonte relevante de variação a ser investigada. |
 | **Peças de produção** | Em geral utilizam-se padrões, não peças da linha. | Participam diretamente do estudo e influenciam a interpretação. |
-| **Resultado** | Relação entre referência e indicação, possíveis correções e incerteza de calibração. | Diagnóstico de desempenho, incluindo componentes de variação, tendência ou estabilidade, conforme o estudo. |
+| **Resultado** | Relação entre referência e indicação, possíveis correções e incerteza de medição associada aos resultados da calibração. | Diagnóstico de desempenho, incluindo componentes de variação, tendência ou estabilidade, conforme o estudo. |
 | **Adequação ao uso** | Não é garantida automaticamente pela calibração. | Avaliar a adequação à finalidade é o foco central da análise. |
 
 : Comparação prática entre calibração e MSA. {#tbl-calibracao-msa tbl-colwidths="[22,39,39]"}
 
 ### Cinco perguntas antes de confiar nos dados de uma medição
 
-Antes de liberar um lote, ajustar uma máquina ou investigar uma reclamação, passe o processo por este roteiro breve.
+Antes de utilizar os resultados de uma medição para tomar decisões, avalie o sistema de medição seguindo este breve roteiro.
 
-1. **O certificado foi interpretado frente ao critério da aplicação?** Avalie erro de indicação, incerteza e faixa calibrada, não apenas a data da etiqueta.
-2. **As peças chegam em condição térmica e geométrica controlada?** Confira temperatura, limpeza, rebarbas e se a posição e a direção de medição correspondem à característica especificada.
-3. **Os operadores aplicam o mesmo posicionamento e a mesma força de contato?** Verifique fixação padronizada e uso consistente da catraca ou do dispositivo de força constante.
-4. **O desempenho é compatível com a decisão?** Considere tendência, dispersão, resolução e incerteza, além da tolerância do produto ou da variação real do processo.
-5. **Há evidência de desempenho nas condições reais de uso?** Se a única garantia ainda for o certificado de laboratório, existe um ponto cego entre o instrumento e a decisão industrial.
+1. **O que se pretende medir e com qual finalidade?** Defina claramente a grandeza a ser medida e os requisitos da aplicação.
+2. **Os instrumentos são adequados e estão sob controle metrológico?** Verifique a faixa de medição, a resolução, os resultados das calibrações e a rastreabilidade metrológica, quando aplicável.
+3. **O procedimento de medição está definido e é executado de forma consistente?** Considere a competência dos operadores, as condições ambientais, a preparação do objeto de medição e os demais fatores que podem influenciar o resultado.
+4. **O desempenho do sistema é adequado às necessidades da aplicação?** Avalie a tendência, a variabilidade, a estabilidade e a incerteza de medição, conforme os requisitos estabelecidos.
+5. **Existem evidências de que o sistema mantém seu desempenho nas condições reais de uso?** Utilize estudos de MSA, verificações periódicas ou outros métodos de avaliação apropriados à aplicação.
 
 ::: {.callout-tip title="Dica prática"}
-Ao revisar um certificado de calibração, não pare na pergunta "o instrumento está calibrado?". Dê o passo seguinte e pergunte se, com esse equipamento, esse método, essas peças, esses operadores e esse ambiente, os dados são realmente adequados para a decisão que você precisa tomar.
+Não se limite à pergunta "o instrumento está calibrado?". Considere o sistema de medição como um todo e avalie se os resultados são adequados para a decisão que você precisa tomar.
 :::
 
-## O próximo passo para decisões mais seguras
+## Medições confiáveis para decisões mais seguras
 
-Separar o desempenho do instrumento em laboratório do comportamento do sistema de medição na produção evita dois prejuízos comuns. O primeiro é gastar em equipamentos mais caros quando a causa real está na temperatura, na fixação ou no procedimento. O segundo é ajustar máquinas ou descartar peças reagindo a ruído de medição como se fosse variação do processo.
+Compreender a diferença entre o desempenho de um instrumento calibrado e o desempenho do sistema de medição nas condições reais de uso é fundamental para identificar problemas, reduzir desperdícios e evitar decisões equivocadas.
 
-Quando essa variabilidade do sistema atua perto dos limites de especificação, o impacto sobre custos de refugo e reclamações de cliente aparece depressa. No próximo artigo desta série, vamos investigar exatamente esse risco respondendo à pergunta **uma peça boa pode ser reprovada pela medição?**
+Seja na indústria, em um laboratório ou em uma atividade de pesquisa, a qualidade dos resultados depende de fatores que vão além do instrumento: o método, as pessoas, as condições ambientais e as características daquilo que se pretende medir também precisam ser considerados.
+
+**A calibração e o MSA são ferramentas complementares.** Avaliar o sistema de medição como um todo e verificar sua adequação à finalidade pretendida permite tomar decisões mais fundamentadas e com maior confiança nos resultados.
 
 ## Referências e fontes
 

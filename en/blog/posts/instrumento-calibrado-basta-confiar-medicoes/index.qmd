@@ -125,30 +125,32 @@ MSA is broader than Gage R&R (a study of repeatability and reproducibility). It 
 | **Evaluation conditions** | Specified and controlled calibration conditions. | Study conditions representative of actual shop-floor or laboratory operation. |
 | **Role of operators** | Not typically the direct subject of evaluation. | May represent a major source of variation to be quantified. |
 | **Role of production parts** | Reference standards are typically measured rather than line parts. | Real parts take part directly and shape interpretation. |
-| **Main output** | Relationship between reference and indication, possible corrections and calibration uncertainty. | Performance diagnostics, including variance components, bias or stability, depending on the study. |
+| **Main output** | Relationship between reference and indication, possible corrections and measurement uncertainty associated with the calibration results. | Performance diagnostics, including variance components, bias or stability, depending on the study. |
 | **Fitness for purpose** | Not automatically established by calibration. | Assessing fitness for the intended purpose is the central goal. |
 
 : Practical comparison between calibration and MSA. {#tbl-calibracao-msa tbl-colwidths="[22,39,39]"}
 
 ### Five questions before trusting measurement data
 
-Before releasing a batch, adjusting a machine or investigating a customer complaint, run your measurement process through this brief checklist.
+Before using measurement results to make decisions, evaluate the measurement system using this brief checklist.
 
-1. **Has the certificate been interpreted against the application criterion?** Check indication error, uncertainty and calibrated range rather than only the date on the sticker.
-2. **Do parts reach the gauge in a controlled thermal and geometric state?** Verify temperature, cleanliness, burrs and whether the measurement position and direction match the specified characteristic.
-3. **Do all operators apply the same positioning and contact force?** Confirm standardised fixturing and consistent use of constant-force ratchets or stops.
-4. **Is performance compatible with the decision?** Consider bias, dispersion, resolution and uncertainty, as well as product tolerance or actual process variation.
-5. **Is there evidence of performance under actual operating conditions?** If a laboratory calibration certificate is the only proof on file, an important blind spot remains between the instrument and the industrial decision.
+1. **What is to be measured and for what purpose?** Clearly define the quantity to be measured and the application requirements.
+2. **Are the instruments suitable and under metrological control?** Check their measuring range, resolution, calibration results and metrological traceability, where applicable.
+3. **Is the measurement procedure defined and followed consistently?** Consider operator competence, environmental conditions, preparation of the object being measured and other factors that may influence the result.
+4. **Is system performance adequate for the application?** Assess bias, variability, stability and measurement uncertainty according to the established requirements.
+5. **Is there evidence that the system maintains its performance under actual operating conditions?** Use MSA studies, periodic checks or other assessment methods appropriate to the application.
 
 ::: {.callout-tip title="Practical tip"}
-When reviewing a calibration certificate, do not stop at asking "is the instrument calibrated?". Take the next step and ask whether, with this device, this method, these parts, these operators and this environment, the resulting data are genuinely fit for the decision you need to make.
+Do not stop at asking "is the instrument calibrated?". Consider the measurement system as a whole and assess whether its results are fit for the decision you need to make.
 :::
 
-## The next step towards safer decisions
+## Reliable measurements for safer decisions
 
-Separating an instrument's laboratory behaviour from the performance of the full measurement system on the production line prevents two costly mistakes. The first is buying pricier equipment when the root cause sits in temperature, fixturing or procedure. The second is adjusting processes or scrapping parts in response to measurement noise mistaken for real manufacturing variation.
+Understanding the difference between the performance of a calibrated instrument and that of the measurement system under actual operating conditions is essential for identifying problems, reducing waste and avoiding incorrect decisions.
 
-When measurement variability operates close to specification limits, its effect on scrap costs and customer complaints surfaces quickly. In the next article in this series, we will examine that exact risk by asking **can a good part be rejected by the measurement process?**
+Whether in industry, in a laboratory or in research, the quality of measurement results depends on more than the instrument: the method, people, environmental conditions and characteristics of what is being measured must also be considered.
+
+**Calibration and MSA are complementary tools.** Evaluating the measurement system as a whole and assessing its fitness for the intended purpose supports better-informed decisions and greater confidence in measurement results.
 
 ## References and Sources
 
