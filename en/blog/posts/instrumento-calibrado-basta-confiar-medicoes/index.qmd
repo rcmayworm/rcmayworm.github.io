@@ -27,7 +27,7 @@ When that happens, the first instinct is usually to check whether the instrument
 
 ## What calibration actually tells us
 
-According to the **International Vocabulary of Metrology (VIM)**, calibration involves comparing, under specified conditions, instrument indications with values provided by measurement standards, considering the associated uncertainties on both sides. This relationship allows a measurement result to be obtained from an indication.
+According to the **International Vocabulary of Metrology (VIM)** ([VIM 2.39](https://jcgm.bipm.org/vim/en/2.39.html)), calibration involves comparing, under specified conditions, instrument indications with values provided by measurement standards, considering the associated uncertainties on both sides. This relationship allows a measurement result to be obtained from an indication.
 
 In practice, calibration can tell us how far an instrument deviates from a reference, what corrections can be applied and what uncertainty accompanies the calibration results. It is an important element in establishing metrological traceability for subsequent measurement results.
 
@@ -35,9 +35,9 @@ Yet **filing a certificate is very different from interpreting its results**. Ch
 
 Three frequent misconceptions also deserve quick clarification.
 
-- **Calibration is not adjustment.** Calibration characterises the behaviour of the device against a reference standard without necessarily modifying it. Adjustment is a separate operation that alters the instrument to provide prescribed indications. A device can return calibrated from a laboratory and still require correction or repair.
+- **Calibration is not adjustment.** Calibration characterises the behaviour of the device against a reference standard without necessarily modifying it. Adjustment ([VIM 3.11](https://jcgm.bipm.org/vim/en/3.11.html)) is a separate operation that alters the instrument to provide prescribed indications. A device can return calibrated from a laboratory and still require correction or repair.
 - **Calibration is not approval.** A calibrated instrument may have errors exceeding the limits acceptable for a particular application. Its results must be assessed against established criteria.
-- **Traceability does not guarantee fitness for purpose.** The VIM explicitly notes that metrological traceability of a measurement result does not by itself ensure that its measurement uncertainty is adequate for a given purpose, nor does it guarantee the absence of human mistakes.
+- **Traceability does not guarantee fitness for purpose.** The VIM ([VIM 2.41](https://jcgm.bipm.org/vim/en/2.41.html), Note 5) explicitly notes that metrological traceability of a measurement result does not by itself ensure that its measurement uncertainty is adequate for a given purpose, nor does it guarantee the absence of human mistakes.
 
 ::: {.callout-important title="Metrological alert"}
 The certificate documents the instrument's performance under the specified calibration conditions. By itself, it does not prove that data collected on the shop floor are adequate to accept parts or control a process.
@@ -63,7 +63,7 @@ At the inspection bench, however, the pins arrive warm, sometimes at 32 °C, are
 
 Temperature alone may matter: a 25 mm steel pin at 32 °C may have a diameter around 3.5 µm greater than at 20 °C (an estimate for free expansion, assuming a thermal expansion coefficient of 11.5 µm/(m·K) and neglecting thermal effects on the micrometre). If all parts are at the same temperature, this effect can shift readings without increasing their spread. If temperature varies, it can also contribute to variability. The usual reference temperature for dimensional specifications is 20 °C (ISO 1).
 
-There is another detail: if a part is out of round, measuring in different directions may mean measuring genuinely different diameters. That is why the **measurand**, or the quantity intended to be measured, must be defined. Here, imagine that the goal is a local diameter at a specified position and direction, referred to 20 °C.
+There is another detail: if a part is out of round, measuring in different directions may mean measuring genuinely different diameters. That is why the **measurand** ([VIM 2.3](https://jcgm.bipm.org/vim/en/2.3.html)), or the quantity intended to be measured, must be defined. Here, imagine that the goal is a local diameter at a specified position and direction, referred to 20 °C.
 
 @fig-fontes-variancia shows a simplified hypothetical uncertainty budget for this situation. It illustrates how in-use conditions may outweigh the contribution associated with calibration.
 
@@ -75,7 +75,7 @@ The point is simple: calibration characterises the instrument, but does not auto
 
 ## A measuring instrument is not a measurement system
 
-The VIM distinguishes between a **measuring instrument** (a device used to make measurements) and a **measuring system** (one or more measuring instruments and, where needed, auxiliary devices). Industrial MSA extends this perspective to the measurement process as a whole. Its influences can be organised using the **SWIPE** model, standing for *Standard, Workpiece, Instrument, Person/Procedure and Environment*.
+The VIM distinguishes between a **measuring instrument** (a device used to make measurements; [VIM 3.1](https://jcgm.bipm.org/vim/en/3.1.html)) and a **measuring system** (one or more measuring instruments and, where needed, auxiliary devices; [VIM 3.2](https://jcgm.bipm.org/vim/en/3.2.html)). Industrial MSA extends this perspective to the measurement process as a whole. Its influences can be organised using the **SWIPE** model, standing for *Standard, Workpiece, Instrument, Person/Procedure and Environment*.
 
 These six major elements may influence the result, including fixturing and software where applicable. @fig-modelo-swipe places the measurement result at the centre and shows that the instrument is only one of six interacting inputs.
 
@@ -97,9 +97,9 @@ Even when environment and procedure are well controlled, a calibrated device can
 
 The same calibrated calliper may be suitable for a feature with a 1.0 mm tolerance and unsuitable for one with a 0.05 mm tolerance, depending on its performance in use. Requirements also shift with the purpose of the data. In **product acceptance**, results are assessed against specification limits according to a decision rule that considers uncertainty and the risks involved. In **process control**, the system must detect gradual tool wear and real part-to-part shifts before defects occur.
 
-To judge whether the system is up to the job, it helps to separate two dimensions introduced in our post on [accuracy and precision](../exatidao-e-precisao/index.qmd). **Location** reflects systematic behaviour, showing whether the mean of repeated readings matches the reference or displays a **bias**. **Dispersion** reflects how widely repeated readings scatter under defined conditions. Under the VIM, **accuracy** and **trueness** are qualitative concepts rather than single numbers. In practice, we quantify measurement error, bias, standard deviation and uncertainty.
+To judge whether the system is up to the job, it helps to separate two dimensions introduced in our post on [accuracy and precision](../exatidao-e-precisao/index.qmd). **Location** reflects systematic behaviour, showing whether the mean of repeated readings matches the reference or displays a **bias**. **Dispersion** reflects how widely repeated readings scatter under defined conditions. Under the VIM, **accuracy** ([VIM 2.13](https://jcgm.bipm.org/vim/en/2.13.html)) and **trueness** ([VIM 2.14](https://jcgm.bipm.org/vim/en/2.14.html)) are qualitative concepts rather than single numbers. In practice, we quantify measurement error, bias, standard deviation and uncertainty.
 
-A third condition is often overlooked, namely **resolution and discrimination**. A calibrated instrument may still have increments too coarse to separate physically distinct parts, grouping continuous variation into a few flat steps. The opposite trap is equally deceptive. Displaying extra decimal places does not guarantee that small differences between parts can be distinguished when measurement variability is high.
+A third condition is often overlooked, namely **resolution** ([VIM 4.14](https://jcgm.bipm.org/vim/en/4.14.html)) and **discrimination**. A calibrated instrument may still have increments too coarse to separate physically distinct parts, grouping continuous variation into a few flat steps. The opposite trap is equally deceptive. Displaying extra decimal places does not guarantee that small differences between parts can be distinguished when measurement variability is high.
 
 @fig-situacoes-discriminacao illustrates three situations using the same two parts, with reference values of 24.980 mm and 25.020 mm. In (a) and (b), the normal curves represent the same means but different dispersions, with five simulated readings per part. In (c), an instrument with an increment of 0.05 mm rounds both reference values to the same indication. The rectangular distribution models the uncertainty due to resolution, rather than the distribution of repeated readings.
 
@@ -114,7 +114,7 @@ Calibration and MSA are not competing alternatives. They answer different questi
 - **Calibration does not replace MSA.** An instrument calibrated in a laboratory can still yield unusable shop-floor data when parts, operators, fixtures, temperature or coarse resolution undermine actual operation.
 - **MSA does not replace calibration.** Repeatability and reproducibility studies evaluate spread around the system's own average. A system can produce highly consistent readings and still exhibit systematic error. Repeatability and reproducibility studies alone do not demonstrate metrological traceability.
 
-MSA is broader than Gage R&R (a study of repeatability and reproducibility). It can also assess bias (systematic deviation), linearity (how bias changes across the measuring range), stability over time and the ability to distinguish parts.
+MSA is broader than Gage R&R (a study of repeatability, [VIM 2.21](https://jcgm.bipm.org/vim/en/2.21.html), and reproducibility, [VIM 2.25](https://jcgm.bipm.org/vim/en/2.25.html)). It can also assess bias (systematic deviation), linearity (how bias changes across the measuring range), stability over time and the ability to distinguish parts.
 
 @tbl-calibracao-msa summarises how the two disciplines work together in industrial practice.
 
@@ -154,7 +154,7 @@ Whether in industry, in a laboratory or in research, the quality of measurement 
 
 ## References and Sources
 
-- **JCGM 200:2012.** *International Vocabulary of Metrology — Basic and general concepts and associated terms (VIM)*, 3rd edition. [DOI: 10.59161/JCGM200-2012](https://doi.org/10.59161/JCGM200-2012). [VIM definition of calibration](https://jcgm.bipm.org/vim/en/2.39.html) and [VIM definition of metrological traceability](https://jcgm.bipm.org/vim/en/2.41.html); [measuring system](https://jcgm.bipm.org/vim/en/3.2.html).
+- **JCGM 200:2012.** *International Vocabulary of Metrology — Basic and general concepts and associated terms (VIM)*, 3rd edition. [DOI: 10.59161/JCGM200-2012](https://doi.org/10.59161/JCGM200-2012).
 
 - **JCGM 100:2008(E).** *Evaluation of measurement data — Guide to the expression of uncertainty in measurement (GUM).* [DOI: 10.59161/JCGM100-2008E](https://doi.org/10.59161/JCGM100-2008E).
 
